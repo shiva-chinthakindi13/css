@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parents > h1{
+        color:magenta;
+        background:aqua;
+    }
+    .sub-store > .sub-store1 > #king{
+        color:blueviolet;
+        
+    }
+    .parents p{
+        background-color: lightcoral;
+    }
+    .parents > h1~h2{
+        color:darkolivegreen;
+    }
+    </style>
+</head>
+<body>
+    <div class="parents">
+        <h1>Eshwar</h1>
+        <p>pournami</p>
+        <h2>Munna</h2>
+        <h3>Varsham</h3>
+        <h4>Adavai ramudu</h4>
+        <div class="sub-store">
+            <p>Yogi</p>
+            <p>chatrapati</p>
+            <div class="sub-store1">
+                <p id="king">salaar</p>
+                <p>kalki</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
